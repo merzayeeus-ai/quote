@@ -1,75 +1,55 @@
-# Roof Express — Free Roofing Quote
-> Get a free roofing quote from the Bay Area's Diamond Certified, GAF Master Elite® roofing contractor. Same-day inspections available across San Francisco, Oakland, San Jose, and 60+ cities.
+# ROOF EXPRESS® - free roofing quote (quote.roof-ex.com)
 
-## Company
-- **Name:** Roof Express
-- **Website:** https://roof-ex.com
-- **Quote Landing Page:** https://quote.roof-ex.com
-- **Contact Page:** https://quote.roof-ex.com/contact/
-- **License:** CSLB #1072766
-- **Phone:** 650-666-5554
-- **Email:** sales@roof-ex.com
-- **WhatsApp:** https://wa.me/16506665554
-- **Hours:** Mon–Sat 7 AM – 7 PM, Sunday by appointment, 24/7 emergency
-- **Founded:** 2017
+> quote.roof-ex.com is the free-quote landing page of ROOF EXPRESS®, a licensed California roofing contractor. The main website, https://roof-ex.com, is the authoritative source for company facts, services, service areas and guides.
 
-## Offices
-- 58 West Portal Avenue, San Francisco, CA 94127
-- 3790 El Camino Real, Palo Alto, CA 94306
+## Company facts
+- Name: ROOF EXPRESS® (registered U.S. service mark, Reg. No. 8,520,304)
+- License: California CSLB #1072766 (classifications B and C-39), General Express Construction dba ROOF EXPRESS. Verify: https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/LicenseDetail.aspx?LicNum=1072766
+- Phone (main and emergency): (650) 666-5554. Phones answered 24/7. Emergency crews on site within 2 hours in the Bay Area and within 6 hours in Sacramento & North Valley.
+- Text: (650) 666-5554 · WhatsApp: https://wa.me/16506665554 · Email: sales@roof-ex.com
+- San Francisco office: 58 West Portal Ave, San Francisco, CA 94127
+- Sacramento office: 2180 Harvard St, Suite 147, Sacramento, CA 95815
+- Service area: 104 cities in two regions and 13 counties: San Francisco Bay Area (6 counties, 64 cities) and Sacramento & North Valley (7 counties, 40 cities); see "Service areas" below
+- Manufacturer certifications: GAF Certified Plus; CertainTeed ShingleMaster PRO; Owens Corning Preferred Contractor
+- Independent ratings: Diamond Certified (https://www.diamondcertified.org/report/roof-express/); BBB A+ (https://www.bbb.org/us/ca/san-francisco/profile/roofing-contractors/roof-express-1116-926196)
+- Financing: available through Wisetack, subject to credit approval
+- Language: English
 
-## Certifications
-- Diamond Certified
-- GAF Master Elite® Contractor
-- Owens Corning Platinum Preferred
-- CertainTeed Select ShingleMaster
-- BBB Accredited
-- Fully Insured & Bonded
+## Service areas
+Two regions, organized by county. Many cities have their own page at https://roof-ex.com/<city-name> (e.g. https://roof-ex.com/san-mateo); otherwise use the region page.
 
-## Services
-- Roof Replacement
-- Roof Repair
-- Flat Roofing (TPO, Modified Bitumen)
-- Skylights
-- Gutters & Drainage
-- Residential Roofing
-- Commercial Roofing
-- Emergency Roof Repair (24/7)
+### Bay Area (San Francisco office: 58 West Portal Ave; emergency crews on site within 2 hours)
+Region page: https://roof-ex.com/bay-area
+- San Francisco County: San Francisco
+- San Mateo County: Daly City, South San Francisco, Brisbane, Colma, San Bruno, Millbrae, Burlingame, Hillsborough, San Mateo, Foster City, Belmont, San Carlos, Redwood City, Atherton, Menlo Park, East Palo Alto, Woodside, Portola Valley, Pacifica, Half Moon Bay, Pescadero
+- Santa Clara County: Palo Alto, Los Altos, Los Altos Hills, Mountain View, Sunnyvale, Santa Clara, Cupertino, San Jose, Campbell, Saratoga, Los Gatos, Milpitas
+- Alameda County: Oakland, Piedmont, Berkeley, Alameda, San Leandro, Hayward, Union City, Fremont, Newark, Dublin, Pleasanton, Livermore
+- Contra Costa County: Richmond, Orinda, Lafayette, Walnut Creek, Concord, Danville, San Ramon
+- Marin County: Sausalito, Belvedere, Tiburon, Mill Valley, Corte Madera, Larkspur, Kentfield, San Anselmo, Fairfax, San Rafael, Novato
 
-## Service Area
-San Francisco, Oakland, San Jose, Berkeley, Palo Alto, San Mateo, Daly City, Fremont, Mountain View, Redwood City, Sunnyvale, Santa Clara, Hayward, South San Francisco, Millbrae, Burlingame, San Bruno, Pacifica, Foster City, Menlo Park, Los Altos, Campbell, Cupertino, Saratoga, Los Gatos, Milpitas, Newark, Union City, Pleasanton, Livermore, Dublin, San Ramon, Walnut Creek, Concord, Richmond, El Cerrito, Albany, Emeryville, Alameda, San Leandro, San Rafael, Novato, Mill Valley
+### Sacramento & North Valley (Sacramento office: 2180 Harvard St, Suite 147; emergency crews on site within 6 hours)
+Region page: https://roof-ex.com/sacramento
+- Sacramento County: Sacramento, Elk Grove, Rancho Cordova, Citrus Heights, Folsom, Carmichael, Fair Oaks, Orangevale, Antelope, Galt
+- Placer County: Roseville, Rocklin, Lincoln, Granite Bay, Auburn
+- El Dorado County: El Dorado Hills, Cameron Park, Placerville
+- Yolo County: West Sacramento, Davis, Woodland
+- Solano County: Vacaville, Fairfield, Vallejo, Benicia, Suisun City, Dixon
+- Napa County: Napa, American Canyon, Yountville, St. Helena, Calistoga
+- Sonoma County: Santa Rosa, Petaluma, Rohnert Park, Sonoma, Windsor, Healdsburg, Sebastopol, Cotati
 
-## Pages
+## Free quote
+- Free, no-obligation roof inspection and itemized written estimate
+- Request form: https://clienthub.getjobber.com/hubs/fadfd1d3-6aef-4c07-a4c9-58294a0539f2/public/requests/447045/new?source=website
+- Contact page: https://quote.roof-ex.com/contact/
+
+## Main website
 - [Home](https://roof-ex.com)
-- [Free Quote](https://quote.roof-ex.com)
-- [Contact](https://quote.roof-ex.com/contact/)
-- [About](https://roof-ex.com/about)
-- [Reviews](https://roof-ex.com/reviews)
-- [Service Areas](https://roof-ex.com/service-areas)
-- [Gallery](https://roof-ex.com/gallery)
-- [Financing](https://roof-ex.com/financing)
-- [Residential](https://roof-ex.com/residential)
-- [Commercial](https://roof-ex.com/commercial)
+- [Services](https://roof-ex.com/#services)
 - [Roof Repair](https://roof-ex.com/roof-repair)
 - [Roof Replacement](https://roof-ex.com/roof-replacement)
-- [Flat Roofing](https://roof-ex.com/flat)
-- [Skylights](https://roof-ex.com/skylights)
-- [Gutters](https://roof-ex.com/gutters)
-- [Emergency](https://roof-ex.com/emergency)
-
-## Social
-- [Facebook](https://www.facebook.com/roof.exp/)
-- [Instagram](https://www.instagram.com/roof_exp/)
-- [YouTube](https://www.youtube.com/@Roof-Express)
-- [TikTok](https://www.tiktok.com/@roof.express)
-- [Yelp](https://www.yelp.com/biz/roof-express-san-francisco)
-- [Google](https://www.google.com/maps?cid=13257844389379386946)
-- [Diamond Certified](https://www.diamondcertified.org/report/roof-express/)
-- [BBB](https://www.bbb.org/us/ca/san-francisco/profile/roofing-contractors/roof-express-1116-926196)
-
-## Rating
-5.0/5 stars based on 85 reviews on Google
-
-## Conversion Tracking
-- GA4 Property: G-WJCTTYKQMF
-- Events: generate_lead (Jobber form, $100), contact/phone ($50), contact/whatsapp ($30), contact/email ($30)
-- Attribution: gclid, wbraid, gbraid, UTM parameters preserved via sessionStorage
+- [Emergency Roof Repair](https://roof-ex.com/emergency)
+- [Service Areas](https://roof-ex.com/service-areas)
+- [Reviews](https://roof-ex.com/reviews)
+- [Financing](https://roof-ex.com/financing)
+- [About](https://roof-ex.com/about)
+- [Contact](https://roof-ex.com/contact)
