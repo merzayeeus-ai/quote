@@ -3,24 +3,24 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://quote.roof-ex.com/</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://quote.roof-ex.com/images/roof-express-sf-hero.jpeg</image:loc>
       <image:title>Roof Express — Bay Area Roofing Contractor</image:title>
-      <image:caption>GAF Master Elite, CertainTeed, and Owens Corning certified roofing services in San Francisco and the Bay Area</image:caption>
+      <image:caption>GAF Certified Plus, CertainTeed ShingleMaster PRO and Owens Corning Preferred contractor in the Bay Area and Sacramento</image:caption>
     </image:image>
   </url>
   <url>
     <loc>https://quote.roof-ex.com/contact/</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://quote.roof-ex.com/images/roof-express-sf-hero.jpeg</image:loc>
       <image:title>Contact Roof Express — San Francisco Bay Area</image:title>
-      <image:caption>Contact Roof Express for a free roofing estimate — two Bay Area offices in SF and Palo Alto</image:caption>
+      <image:caption>Contact Roof Express for a free roofing estimate — offices in San Francisco and Sacramento</image:caption>
     </image:image>
   </url>
 </urlset>
