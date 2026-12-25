@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "quote",
+  "compatibility_date": "2026-12-17",
+  "observability": { "enabled": true },
+  // Same as the current dashboard switches; quote.roof-ex.com itself is set in the dashboard.
+  "workers_dev": true,
+  "preview_urls": true,
+  "assets": {
+    "directory": ".",
+    // Wrong addresses show 404.html instead of a blank page.
+    "not_found_handling": "404-page"
+  }
+}

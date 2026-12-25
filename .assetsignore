@@ -1,0 +1,12 @@
+# Files that must not be served on the website
+.git
+.gitignore
+.assetsignore
+.wrangler
+node_modules
+wrangler.jsonc
+.dev.vars*
+.env*
+*.log
+_secrets
+pw
