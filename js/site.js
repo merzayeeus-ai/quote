@@ -70,6 +70,15 @@
     return s && s.id ? 'section_' + s.id : 'body';
   }
 
+  /* Google Ads lead goals, the same two as on roof-ex.com. A second tap within 3 seconds is not counted. */
+  var last = {};
+  function adsLead(label) {
+    var now = Date.now();
+    if (navigator.globalPrivacyControl === true || (last[label] && now - last[label] < 3000)) return;
+    last[label] = now;
+    g('event', 'conversion', { send_to: 'AW-16459361173/' + label, value: 1.0, currency: 'USD', transport_type: 'beacon' });
+  }
+
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[href]');
     if (!a) return;
@@ -82,8 +91,10 @@
     else if (/^mailto:/i.test(href)) method = 'email';
 
     if (method) {
+      if (method === 'phone') adsLead('vIF6CPnIq9QdEJXXt6g9');
       g('event', 'contact', { method: method, link_location: where, landing_page: PAGE });
     } else if (/clienthub\.getjobber\.com/i.test(href)) {
+      adsLead('T9JJCPzIq9QdEJXXt6g9');
       g('event', 'quote_form_open', { method: 'jobber_request_form', link_location: where, landing_page: PAGE });
     } else if ((a.classList.contains('city-card') || a.classList.contains('city-link'))) {
       g('event', 'select_content', { content_type: 'city_link', content_id: (a.textContent || '').trim().substring(0, 60), landing_page: PAGE });

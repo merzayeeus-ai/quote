@@ -26,4 +26,6 @@ function gtag() { dataLayer.push(arguments); }
     allow_enhanced_conversions: !optOut,
     cookie_flags: 'SameSite=None;Secure'
   });
+  /* ROOF EXPRESS Google Ads account: lead goals are sent from site.js. */
+  if (!optOut) gtag('config', 'AW-16459361173', { send_page_view: false, allow_enhanced_conversions: false });
 })();
